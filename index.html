@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Auth Validator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="bg-orbit orbit-1"></div>
+    <div class="bg-orbit orbit-2"></div>
+
+    <div class="auth-card">
+      <h1 class="brand">Secure<span>Form</span></h1>
+      <p class="subtitle">Live email & password validation with smooth animations.</p>
+
+      <form class="auth-form" novalidate>
+ 
+        <div class="field">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder=" "
+          />
+          <label for="email">Email address</label>
+          <span class="status-dot"></span>
+          <p class="emailerror">
+            Must be a valid email like <strong>you@example.com</strong>.
+          </p>
+        </div>
+
+ 
+        <div class="field">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="8"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}"
+            placeholder=" "
+          />
+          <label for="password">Password</label>
+          <span class="status-dot"></span>
+          <p class="passworderror">
+            Min 8 chars, 1 uppercase, 1 lowercase, 1 number, 1 symbol.
+          </p>
+        </div>
+
+        <button type="submit" class="primary-btn">
+          Continue
+        </button>
+
+        <p class="footnote">
+          This demo uses only <strong>HTML5 validation</strong> & <strong>CSS</strong> —
+          perfect to practice Promises / Fetch logic on top later.
+        </p>
+      </form>
+    </div>
+  </div>
+   <script src="./script.js"></script>
+</body>
+</html>
+
+
+
+   
